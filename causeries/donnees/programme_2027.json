@@ -1,0 +1,490 @@
+{
+ "services": [
+  {
+   "code": "medecine",
+   "nom": "Médecine générale",
+   "nom_court": "Médecine",
+   "couleur": "#C62828",
+   "ordre": 1
+  },
+  {
+   "code": "maternite",
+   "nom": "Maternité / Gynécologie",
+   "nom_court": "Maternité",
+   "couleur": "#C2256E",
+   "ordre": 2
+  },
+  {
+   "code": "cpn",
+   "nom": "Consultation prénatale (CPN)",
+   "nom_court": "CPN",
+   "couleur": "#8E3BC0",
+   "ordre": 3
+  },
+  {
+   "code": "planification",
+   "nom": "Planification familiale",
+   "nom_court": "Planif. familiale",
+   "couleur": "#5B45C9",
+   "ordre": 4
+  },
+  {
+   "code": "vaccination",
+   "nom": "Vaccination / PEV",
+   "nom_court": "Vaccination",
+   "couleur": "#2557C7",
+   "ordre": 5
+  },
+  {
+   "code": "laboratoire",
+   "nom": "Laboratoire d’analyses médicales",
+   "nom_court": "Laboratoire",
+   "couleur": "#10A0A6",
+   "ordre": 6
+  },
+  {
+   "code": "pharmacie",
+   "nom": "Pharmacie / Dispensation",
+   "nom_court": "Pharmacie",
+   "couleur": "#17774F",
+   "ordre": 7
+  },
+  {
+   "code": "soins",
+   "nom": "Soins infirmiers",
+   "nom_court": "Soins infirmiers",
+   "couleur": "#7FA51F",
+   "ordre": 8
+  },
+  {
+   "code": "pediatrie",
+   "nom": "Pédiatrie",
+   "nom_court": "Pédiatrie",
+   "couleur": "#F08A2A",
+   "ordre": 9
+  },
+  {
+   "code": "hygiene",
+   "nom": "Hygiène et assainissement",
+   "nom_court": "Hygiène",
+   "couleur": "#DDAA00",
+   "ordre": 10
+  }
+ ],
+ "seances": [
+  {
+   "date": "2027-01-04",
+   "journee": "Mois de sensibilisation au cancer du col de l’utérus (janvier)",
+   "organisme": "CIRC / OMS",
+   "theme": "Cancer du col : le vaccin HPV et le suivi gynécologique",
+   "message_cle": "Le vaccin HPV protège nos filles avant l’exposition au virus.",
+   "service": "vaccination"
+  },
+  {
+   "date": "2027-01-11",
+   "journee": "Mois de sensibilisation au cancer du col de l’utérus (janvier)",
+   "organisme": "CIRC / OMS",
+   "theme": "Cancer du col de l’utérus : facteurs de risque et importance du dépistage",
+   "message_cle": "Dépisté tôt, le cancer du col se soigne mieux.",
+   "service": "maternite"
+  },
+  {
+   "date": "2027-01-18",
+   "journee": "Journée mondiale des maladies tropicales négligées (30 janvier)",
+   "organisme": "OMS",
+   "theme": "Maladies tropicales négligées : eau, assainissement et hygiène pour couper la transmission",
+   "message_cle": "Eau propre, latrines et mains lavées coupent la transmission.",
+   "service": "hygiene"
+  },
+  {
+   "date": "2027-01-25",
+   "journee": "Journée mondiale de la lèpre (31 janvier)",
+   "organisme": "OMS / ILEP",
+   "theme": "Lèpre : soins des plaies, prévention des handicaps et fin de la stigmatisation",
+   "message_cle": "La lèpre se guérit : une tache insensible, je consulte.",
+   "service": "soins"
+  },
+  {
+   "date": "2027-02-01",
+   "journee": "Journée mondiale contre le cancer (4 février)",
+   "organisme": "UICC",
+   "theme": "Cancers : les examens de dépistage qui permettent de détecter tôt",
+   "message_cle": "Je n’attends pas d’avoir mal pour me faire dépister.",
+   "service": "laboratoire"
+  },
+  {
+   "date": "2027-02-08",
+   "journee": "Journée internationale de l’épilepsie (8 février)",
+   "organisme": "IBE / ILAE",
+   "theme": "Épilepsie : prendre le traitement chaque jour sans l’arrêter",
+   "message_cle": "Je n’arrête jamais mon traitement sans avis médical.",
+   "service": "pharmacie"
+  },
+  {
+   "date": "2027-02-15",
+   "journee": "Journée internationale du cancer de l’enfant (15 février)",
+   "organisme": "CCI",
+   "theme": "Cancer de l’enfant : signes d’alerte et importance d’une consultation précoce",
+   "message_cle": "Un signe qui dure chez l’enfant : je consulte sans attendre.",
+   "service": "pediatrie"
+  },
+  {
+   "date": "2027-02-22",
+   "journee": "Journée mondiale de l’encéphalite (22 février)",
+   "organisme": "Encephalitis International",
+   "theme": "Encéphalite : symptômes, causes possibles et urgence de la prise en charge",
+   "message_cle": "Fièvre avec confusion ou convulsions : c’est une urgence.",
+   "service": "medecine"
+  },
+  {
+   "date": "2027-03-01",
+   "journee": "Journée internationale de sensibilisation au HPV (4 mars)",
+   "organisme": "IPVS",
+   "theme": "Dépistage du col de l’utérus : qui est concerné, comment se passe l’examen, campagne du 6 mars",
+   "message_cle": "Samedi 6 mars, je viens me faire dépister.",
+   "service": "maternite"
+  },
+  {
+   "date": "2027-03-08",
+   "journee": "Journée internationale des femmes (8 mars) et Journée mondiale du rein (11 mars)",
+   "organisme": "ONU ; ISN / IFKF-WKA",
+   "theme": "Grossesse et reins : hypertension, diabète et protection des reins",
+   "message_cle": "À chaque CPN, je fais contrôler ma tension et mes urines.",
+   "service": "cpn"
+  },
+  {
+   "date": "2027-03-15",
+   "journee": "Mois de sensibilisation à l’endométriose (mars)",
+   "organisme": "Associations d’endométriose",
+   "theme": "Règles douloureuses, cycle et contraception : quand consulter",
+   "message_cle": "Des règles qui empêchent de vivre normalement méritent une consultation.",
+   "service": "planification"
+  },
+  {
+   "date": "2027-03-22",
+   "journee": "Journée mondiale de lutte contre la tuberculose (24 mars)",
+   "organisme": "OMS",
+   "theme": "Tuberculose : crachats, dépistage et diagnostic",
+   "message_cle": "Je tousse depuis deux semaines ou plus : je me fais examiner.",
+   "service": "laboratoire"
+  },
+  {
+   "date": "2027-04-05",
+   "journee": "Journée mondiale de la santé (7 avril)",
+   "organisme": "OMS",
+   "theme": "La santé pour tous : des médicaments de qualité, pas de produits de la rue",
+   "message_cle": "J’achète mes médicaments à la pharmacie, jamais dans la rue.",
+   "service": "pharmacie"
+  },
+  {
+   "date": "2027-04-12",
+   "journee": "Journée mondiale de lutte contre le paludisme (25 avril)",
+   "organisme": "OMS",
+   "theme": "Paludisme pour tous : moustiquaire, test et traitement rapide, chez l’enfant comme chez l’adulte",
+   "message_cle": "Fièvre : je fais le test le jour même, je ne devine pas.",
+   "service": "medecine"
+  },
+  {
+   "date": "2027-04-19",
+   "journee": "Semaine mondiale de la vaccination (24-30 avril)",
+   "organisme": "OMS",
+   "theme": "Semaine de la vaccination : respecter le calendrier vaccinal",
+   "message_cle": "Un carnet à jour, c’est une famille protégée.",
+   "service": "vaccination"
+  },
+  {
+   "date": "2027-04-26",
+   "journee": "Semaine mondiale de la vaccination (24-30 avril) et Journée internationale de la sage-femme (5 mai)",
+   "organisme": "OMS ; ICM",
+   "theme": "Grossesse protégée : moustiquaire, traitement préventif du paludisme et vaccin antitétanique",
+   "message_cle": "Enceinte, je dors sous moustiquaire et je ne manque aucune CPN.",
+   "service": "cpn"
+  },
+  {
+   "date": "2027-05-03",
+   "journee": "Journée mondiale de l’hygiène des mains (5 mai) ; séance du personnel : santé et sécurité au travail",
+   "organisme": "OMS",
+   "theme": "Hygiène des mains : moments clés et prévention des infections au quotidien",
+   "message_cle": "Des mains propres au bon moment évitent bien des infections.",
+   "service": "hygiene"
+  },
+  {
+   "date": "2027-05-10",
+   "journee": "Journée mondiale de l’hypertension (17 mai)",
+   "organisme": "Ligue mondiale contre l’hypertension (WHL)",
+   "theme": "Hypertension : contrôler sa tension, réduire le sel et suivre son traitement",
+   "message_cle": "L’hypertension ne prévient pas : je fais mesurer ma tension.",
+   "service": "soins"
+  },
+  {
+   "date": "2027-05-24",
+   "journee": "Journée mondiale de la thyroïde (25 mai)",
+   "organisme": "Thyroid Federation International",
+   "theme": "Thyroïde : le dosage de la TSH, quand le demander",
+   "message_cle": "Un gonflement du cou ou une fatigue qui dure : j’en parle au soignant.",
+   "service": "laboratoire"
+  },
+  {
+   "date": "2027-05-31",
+   "journee": "Journée mondiale sans tabac (31 mai)",
+   "organisme": "OMS",
+   "theme": "Tabac : dépendance, aide à l’arrêt et produits à éviter",
+   "message_cle": "Il n’est jamais trop tard pour arrêter de fumer.",
+   "service": "pharmacie"
+  },
+  {
+   "date": "2027-06-07",
+   "journee": "Journée mondiale de la sécurité sanitaire des aliments (7 juin)",
+   "organisme": "OMS / FAO",
+   "theme": "Alimentation de l’enfant : aliments sûrs et prévention de la diarrhée",
+   "message_cle": "Aliments bien cuits, eau potable et mains lavées évitent la diarrhée.",
+   "service": "pediatrie"
+  },
+  {
+   "date": "2027-06-14",
+   "journee": "Journée mondiale du donneur de sang (14 juin) et Journée mondiale de la drépanocytose (19 juin)",
+   "organisme": "OMS ; ONU",
+   "theme": "Don de sang et drépanocytose : sauver des mères et connaître son électrophorèse avant de fonder une famille",
+   "message_cle": "Je donne mon sang et je connais mon électrophorèse.",
+   "service": "maternite"
+  },
+  {
+   "date": "2027-06-28",
+   "journee": "Journée mondiale de la population (11 juillet)",
+   "organisme": "UNFPA",
+   "theme": "Planification familiale : espacement des naissances et information fiable",
+   "message_cle": "Espacer les naissances protège la mère et l’enfant.",
+   "service": "planification"
+  },
+  {
+   "date": "2027-07-05",
+   "journee": "Journée mondiale des zoonoses (6 juillet)",
+   "organisme": "OMSA / FAO",
+   "theme": "Maladie du charbon et autres zoonoses : faire vacciner le bétail, éviter les animaux malades",
+   "message_cle": "Je ne touche ni ne mange un animal trouvé mort.",
+   "service": "vaccination"
+  },
+  {
+   "date": "2027-07-12",
+   "journee": "Journée mondiale du cerveau (22 juillet)",
+   "organisme": "Fédération mondiale de neurologie",
+   "theme": "Santé cérébrale : AVC, signes d’alerte et prise en charge urgente",
+   "message_cle": "Bouche déviée, bras faible, parole difficile : à l’hôpital tout de suite.",
+   "service": "medecine"
+  },
+  {
+   "date": "2027-07-19",
+   "journee": "Journée mondiale de prévention de la noyade (25 juillet)",
+   "organisme": "OMS / ONU",
+   "theme": "Noyade de l’enfant : ne jamais le laisser seul près de l’eau",
+   "message_cle": "Près de l’eau, je ne quitte jamais l’enfant des yeux.",
+   "service": "pediatrie"
+  },
+  {
+   "date": "2027-07-26",
+   "journee": "Journée mondiale contre l’hépatite (28 juillet)",
+   "organisme": "OMS",
+   "theme": "Hépatites B et C : se faire dépister",
+   "message_cle": "L’hépatite peut être silencieuse : seul le test le dit.",
+   "service": "laboratoire"
+  },
+  {
+   "date": "2027-08-02",
+   "journee": "Semaine mondiale de l’allaitement maternel (1er-7 août)",
+   "organisme": "WABA / OMS / UNICEF",
+   "theme": "Allaitement maternel : bénéfices, démarrage précoce et accompagnement",
+   "message_cle": "Le sein dès la première heure, et rien d’autre pendant six mois.",
+   "service": "maternite"
+  },
+  {
+   "date": "2027-08-09",
+   "journee": "Journée internationale de la jeunesse (12 août)",
+   "organisme": "ONU",
+   "theme": "Adolescents et jeunes : santé sexuelle, prévention et accès confidentiel aux soins",
+   "message_cle": "Jeune, je peux poser mes questions sans honte au centre.",
+   "service": "planification"
+  },
+  {
+   "date": "2027-08-16",
+   "journee": "Journée mondiale de l’aide humanitaire (19 août)",
+   "organisme": "ONU",
+   "theme": "Santé en situation d’urgence : premiers réflexes, orientation et continuité des soins",
+   "message_cle": "Je protège, j’alerte, puis je porte secours.",
+   "service": "soins"
+  },
+  {
+   "date": "2027-08-23",
+   "journee": "Journée de la médecine traditionnelle africaine (31 août)",
+   "organisme": "OMS Afrique",
+   "theme": "Plantes et médicaments : précautions, dosage et interactions",
+   "message_cle": "Je dis au soignant toutes les plantes que je prends.",
+   "service": "pharmacie"
+  },
+  {
+   "date": "2027-08-30",
+   "journee": "Journée internationale de l’alphabétisation (8 septembre)",
+   "organisme": "UNESCO",
+   "theme": "Comprendre son carnet de grossesse et ses rendez-vous",
+   "message_cle": "Mon carnet m’accompagne à chaque visite.",
+   "service": "cpn"
+  },
+  {
+   "date": "2027-09-06",
+   "journee": "Journée mondiale de la sécurité des patients (17 septembre)",
+   "organisme": "OMS",
+   "theme": "Sécurité du patient : poser ses questions, vérifier son identité et son traitement",
+   "message_cle": "Je dis mon nom et je demande à quoi sert mon traitement.",
+   "service": "soins"
+  },
+  {
+   "date": "2027-09-13",
+   "journee": "Journée mondiale de la maladie d’Alzheimer (21 septembre)",
+   "organisme": "ADI",
+   "theme": "Maladie d’Alzheimer : signes précoces et idées reçues",
+   "message_cle": "Ce n’est ni la sorcellerie ni l’âge : c’est une maladie.",
+   "service": "medecine"
+  },
+  {
+   "date": "2027-09-20",
+   "journee": "Journée mondiale contre la rage (28 septembre)",
+   "organisme": "GARC / OMS",
+   "theme": "Rage : conduite à tenir après une morsure et vaccination post-exposition",
+   "message_cle": "Morsure : je lave 15 minutes à l’eau et au savon, puis je consulte aussitôt.",
+   "service": "vaccination"
+  },
+  {
+   "date": "2027-09-27",
+   "journee": "Journée mondiale de la santé mentale (10 octobre)",
+   "organisme": "OMS",
+   "theme": "Stress de l’enfant et de l’adolescent : signes et soutien des parents",
+   "message_cle": "J’écoute mon enfant avant de le juger.",
+   "service": "pediatrie"
+  },
+  {
+   "date": "2027-10-04",
+   "journee": "Journée mondiale de l’habitat (4 octobre) et Journée mondiale du lavage des mains (15 octobre)",
+   "organisme": "ONU-Habitat ; Global Handwashing Partnership",
+   "theme": "Maison saine, mains propres : eau, déchets, assainissement et lavage des mains au savon",
+   "message_cle": "Une maison propre et du savon protègent toute la famille.",
+   "service": "hygiene"
+  },
+  {
+   "date": "2027-10-11",
+   "journee": "Journée mondiale de l’alimentation (16 octobre)",
+   "organisme": "FAO",
+   "theme": "Nutrition de l’enfant : repas variés et signes de malnutrition",
+   "message_cle": "Un repas varié chaque jour aide mon enfant à bien grandir.",
+   "service": "pediatrie"
+  },
+  {
+   "date": "2027-10-18",
+   "journee": "Journée mondiale contre la poliomyélite (24 octobre)",
+   "organisme": "Rotary / IMEP",
+   "theme": "Poliomyélite : vaccination, rattrapage vaccinal et protection collective",
+   "message_cle": "La polio ne se guérit pas, mais le vaccin l’évite.",
+   "service": "vaccination"
+  },
+  {
+   "date": "2027-10-25",
+   "journee": "Octobre rose : mois de sensibilisation au cancer du sein (octobre)",
+   "organisme": "OMS",
+   "theme": "Cancer du sein : signes d’alerte et dépistage",
+   "message_cle": "Une boule ou un changement du sein : je consulte vite.",
+   "service": "maternite"
+  },
+  {
+   "date": "2027-11-08",
+   "journee": "Journée mondiale du diabète (14 novembre)",
+   "organisme": "FID / OMS",
+   "theme": "Diabète : la glycémie et l’HbA1c pour détecter et suivre",
+   "message_cle": "Un simple test de glycémie peut révéler un diabète.",
+   "service": "laboratoire"
+  },
+  {
+   "date": "2027-11-15",
+   "journee": "Journée mondiale de la prématurité (17 novembre)",
+   "organisme": "GFCNI",
+   "theme": "Prématurité : facteurs de risque, suivi de grossesse et soins essentiels du nouveau-né",
+   "message_cle": "Un bon suivi de grossesse réduit le risque de naissance trop précoce.",
+   "service": "cpn"
+  },
+  {
+   "date": "2027-11-22",
+   "journee": "Semaine mondiale de sensibilisation à la résistance aux antimicrobiens (18-24 novembre)",
+   "organisme": "OMS / FAO / OMSA / PNUE",
+   "theme": "Résistance aux antibiotiques : bon usage et dangers de l’automédication",
+   "message_cle": "Pas d’antibiotique sans ordonnance.",
+   "service": "pharmacie"
+  },
+  {
+   "date": "2027-11-29",
+   "journee": "Journée mondiale de lutte contre le sida (1er décembre)",
+   "organisme": "ONUSIDA / OMS",
+   "theme": "VIH : prévention, préservatifs et santé sexuelle",
+   "message_cle": "Je me protège et je connais mon statut.",
+   "service": "planification"
+  },
+  {
+   "date": "2027-12-06",
+   "journee": "Journée de la couverture sanitaire universelle (12 décembre)",
+   "organisme": "ONU / OMS",
+   "theme": "Couverture sanitaire universelle : prévention, accès aux soins et utilisation rationnelle des services",
+   "message_cle": "Je consulte tôt : c’est plus simple et souvent moins cher.",
+   "service": "medecine"
+  },
+  {
+   "date": "2027-12-13",
+   "journee": "Journée internationale des migrants (18 décembre)",
+   "organisme": "ONU / OIM",
+   "theme": "Personnes déplacées et migrantes : accueil sans discrimination et accès aux soins",
+   "message_cle": "La santé est un droit pour tous, d’où que l’on vienne.",
+   "service": "soins"
+  },
+  {
+   "date": "2027-12-20",
+   "journee": "Journée internationale de préparation aux épidémies (27 décembre)",
+   "organisme": "ONU / OMS",
+   "theme": "Préparation aux épidémies : signaux d’alerte et gestes de prévention (mains, eau)",
+   "message_cle": "Je signale vite tout cas inhabituel au centre.",
+   "service": "hygiene"
+  },
+  {
+   "date": "2027-12-27",
+   "journee": "Mois de sensibilisation au cancer du col de l’utérus (janvier 2028)",
+   "organisme": "CIRC / OMS",
+   "theme": "Col de l’utérus : le dépistage se prépare dès maintenant",
+   "message_cle": "Je prévois mon dépistage dès janvier.",
+   "service": "cpn"
+  }
+ ],
+ "campagnes": [
+  {
+   "code": "c1",
+   "date": "2027-03-06",
+   "titre": "Protégeons nos filles et nos femmes",
+   "depistage": "Dépistage du col de l’utérus et examen des seins",
+   "vaccination": "Hépatite B ; orientation pour le HPV"
+  },
+  {
+   "code": "c2",
+   "date": "2027-04-24",
+   "titre": "Famille vaccinée, famille protégée",
+   "depistage": "Test du paludisme en cas de fièvre et contrôle des carnets",
+   "vaccination": "Hépatite B ; rattrapage selon le stock"
+  },
+  {
+   "code": "c3",
+   "date": "2027-07-31",
+   "titre": "Stop hépatites",
+   "depistage": "Hépatites B et C ; VIH proposé avec conseil",
+   "vaccination": "Hépatite B pour les personnes non protégées"
+  },
+  {
+   "code": "c4",
+   "date": "2027-11-13",
+   "titre": "Cœur, sucre et souffle",
+   "depistage": "Tension, glycémie, poids et taille",
+   "vaccination": "Hépatite B ; consultation de suite"
+  }
+ ]
+}
