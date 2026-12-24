@@ -84,3 +84,19 @@ class ConnexionTest(BaseTest):
         self.google("collegue@gmail.com")
         Membre.objects.get(email="collegue@gmail.com").delete()
         self.assertEqual(self.client.get("/api/auth/moi/").status_code, 401)
+
+
+class RedirectionTest(BaseTest):
+    @override_settings(CSRF_TRUSTED_ORIGINS=["https://site.exemple.test", "http://localhost:5173"])
+    def test_adresse_principale_renvoie_vers_le_site_pour_tous(self):
+        for client in [self.client, *map(self.en_tant_que, [self.attente, self.agent, self.soignant, self.admin])]:
+            reponse = client.get("/?suite=https://autre.test")
+            self.assertEqual((reponse.status_code, reponse["Location"]), (302, "https://site.exemple.test"))
+
+    @override_settings(CSRF_TRUSTED_ORIGINS=[])
+    def test_sans_site_configure(self):
+        self.assertEqual(self.client.get("/").status_code, 404)
+
+    def test_les_autres_adresses_ne_redirigent_pas(self):
+        self.assertEqual(self.client.get("/inconnue/").status_code, 404)
+        self.assertEqual(self.client.get("/api/seances/").status_code, 401)
